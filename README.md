@@ -1,3 +1,7 @@
+# PID Control - Propotional Integral and Derivative Control
+## About
+This is a demonstration of the implementation of PID control. Starting from Root Locus design, Bode Plots, Routh Hurwitz, Ziegler Nichols methods. 
+It also covers the continuous time implementation of PID. The very basics for any student in control theory. The more detailed version with practical implementations such as discretization, noise, disturbance rejection, derivative kick, integral wind-up, shall be demonstrated in a different folder
 # INDI Control - Incremental Nonlinear Dynamic Inversion
 ## About
 Cant explain right now too much to do. Gtg see ya. Remind later pls byeeeee
